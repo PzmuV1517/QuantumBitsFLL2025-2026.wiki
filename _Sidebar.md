@@ -1,21 +1,3 @@
-# 📂 STRATUM Wiki Sidebar
+# 📂 Sidebar
 
-- [🏠 Home](./README.md)
-- [📋 Project Overview](./project-overview.md)
-- [🛠 Tech Stack](./tech-stack.md)
-- [📁 Project Structure](./project-structure.md)
-- [✨ Features](./features.md)
-  - [Authentication](./features/authentication.md)
-  - [Project Management](./features/project-management.md)
-  - [Collaboration](./features/collaboration.md)
-  - [Notes System](./features/notes.md)
-  - [Data Sync](./features/data-sync.md)
-- [🚀 Setup Instructions](./setup.md)
-  - [Backend](./setup.md#backend)
-  - [Frontend](./setup.md#frontend)
-  - [MinIO](./setup.md#minio)
-- [🔐 Environment Configuration](./environment.md)
-  - [Backend `.env`](./environment.md#backend-env)
-  - [Frontend `.env`](./environment.md#frontend-env)
-- [🎮 Running the App](./running.md)
-- [📚 API Documentation](./api.md)
+
