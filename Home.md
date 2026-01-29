@@ -1,5 +1,7 @@
 # Welcome to STRATUM 🏺
 
+> NOTICE: THIS WIKI IS DEPRECATED AND CONTAINS OUTDATED INFO. REFER TO OUR [READTHEDOCS](https://stratumapp.readthedocs.io/en/latest/) PAGE FOR UPDATED DOCS
+
 > **Revolutionizing archaeological documentation, one layer at a time.**
 
 ![STRATUM Banner](https://img.shields.io/badge/STRATUM-Archaeological%20Platform-FF2A2A?style=for-the-badge)
